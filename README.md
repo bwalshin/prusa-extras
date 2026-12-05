@@ -6,6 +6,11 @@ Prusa Extras brings slicer metadata, filament estimates, printer diagnostics and
 print lifecycle events into Home Assistant. It runs alongside the built-in
 PrusaLink integration and reads directly from your printer's local API.
 
+<p align="center">
+  <img src="docs/images/sensors.png" alt="Prusa Extras sensors showing filament estimates, job details and print history" width="48%" />
+  <img src="docs/images/events-and-diagnostics.png" alt="Prusa Extras print lifecycle events, connectivity and storage diagnostics" width="48%" />
+</p>
+
 ## Features
 
 - **Filament and slicer details:** material, estimated weight, length, volume and
