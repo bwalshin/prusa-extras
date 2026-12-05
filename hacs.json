@@ -1,0 +1,7 @@
+{
+  "name": "Prusa Extras",
+  "homeassistant": "2026.12.0",
+  "zip_release": true,
+  "filename": "prusa_extras.zip",
+  "hide_default_branch": true
+}

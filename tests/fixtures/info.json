@@ -1,0 +1,11 @@
+{
+  "name": "",
+  "location": "Printer Room",
+  "farm_mode": false,
+  "network_error_chime": false,
+  "nozzle_diameter": 0.4,
+  "min_extrusion_temp": 170,
+  "serial": "EXAMPLE-TEST-SERIAL",
+  "hostname": "connect.prusa3d.com",
+  "port": 0
+}

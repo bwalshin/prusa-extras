@@ -1,0 +1,43 @@
+{
+  "storage": [
+    {
+      "path": "/local",
+      "read_only": false,
+      "free_space": 25631928320,
+      "name": "PrusaLink gcodes"
+    },
+    {
+      "path": "/sdcard",
+      "read_only": true
+    }
+  ],
+  "printer": {
+    "state": "PRINTING",
+    "temp_nozzle": 214.8,
+    "temp_bed": 60.3,
+    "axis_z": 2.6,
+    "flow": 95,
+    "speed": 100,
+    "fan_hotend": 4200,
+    "fan_print": 4440,
+    "status_connect": {
+      "ok": true,
+      "message": "OK"
+    },
+    "status_printer": {
+      "ok": true,
+      "message": "OK"
+    },
+    "target_nozzle": 215.0,
+    "target_bed": 60.0
+  },
+  "camera": {
+    "id": "example-camera"
+  },
+  "job": {
+    "id": 596,
+    "progress": 12.0,
+    "time_remaining": 43740,
+    "time_printing": 6339
+  }
+}

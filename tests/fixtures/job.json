@@ -1,0 +1,68 @@
+{
+  "file": {
+    "name": "Example Frame.gcode",
+    "display_name": "Example Frame.gcode",
+    "path": "/PrusaLink gcodes/Example Frame.gcode",
+    "display_path": "/PrusaLink gcodes/Example Frame.gcode",
+    "size": 11454867,
+    "m_timestamp": 1796255049,
+    "refs": {
+      "download": "/api/files/local/PrusaLink gcodes/Example Frame.gcode/raw",
+      "icon": null,
+      "thumbnail": "/api/thumbnails/PrusaLink gcodes/Example Frame.gcode.orig.png"
+    },
+    "meta": {
+      "estimated printing time (normal mode)": "13h 52m 37s",
+      "printer_model": "MK3S",
+      "layer_height": 0.15,
+      "filament_type": "PLA",
+      "normal_percent_present": true,
+      "normal_left_present": true,
+      "quiet_percent_present": true,
+      "quiet_left_present": true,
+      "layer_info_present": true,
+      "max_layer_z": 20.0,
+      "filament used [mm] per tool": [
+        40608.19
+      ],
+      "filament used [mm]": 40608.19,
+      "filament used [cm3] per tool": [
+        97.67
+      ],
+      "filament used [cm3]": 97.67,
+      "filament used [g] per tool": [
+        127.95
+      ],
+      "filament used [g]": 127.95,
+      "filament cost per tool": [
+        3.2
+      ],
+      "filament cost": 3.2,
+      "bed_temperature per tool": [
+        60
+      ],
+      "bed_temperature": 60,
+      "brim_width": 5,
+      "filament_type per tool": [
+        "PLA"
+      ],
+      "fill_density": "20%",
+      "ironing": 0,
+      "nozzle_diameter per tool": [
+        0.4
+      ],
+      "nozzle_diameter": 0.4,
+      "temperature per tool": [
+        215
+      ],
+      "temperature": 215,
+      "estimated_print_time": 49957
+    }
+  },
+  "id": 596,
+  "state": "PRINTING",
+  "progress": 12.0,
+  "time_remaining": 43740,
+  "time_printing": 6362,
+  "inaccurate_estimates": false
+}

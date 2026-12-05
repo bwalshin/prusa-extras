@@ -1,0 +1,97 @@
+{
+  "title": "Prusa Extras",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Prusa Extras",
+        "description": "Connect a real printer or add an offline demo using sample print data.",
+        "menu_options": {
+          "printer": "Connect a printer",
+          "demo": "Demo printer (sample data)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Update PrusaLink credentials",
+        "description": "Enter the login credentials for this printer.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "printer": {
+        "title": "Connect to PrusaLink",
+        "description": "Add supplementary sensors alongside the built-in PrusaLink integration. Use your local printer address and PrusaLink login credentials.",
+        "data": {
+          "host": "Printer address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "demo": {
+        "title": "Add demo printer",
+        "description": "Creates a separate Prusa Extras Demo device using example MK3S responses. No printer address, credentials or network connection are needed. The sample starts printing. Use Configure/options to test paused, finished, idle and error states."
+      }
+    },
+    "error": {
+      "invalid_host": "Enter a local HTTP(S) hostname or IP address, optionally with a port; do not include an API path.",
+      "invalid_auth": "PrusaLink rejected the username or password.",
+      "cannot_connect": "Unable to read the PrusaLink APIs. Check the address, network access and credentials."
+    },
+    "abort": {
+      "already_configured": "This printer already has a Prusa Extras entry.",
+      "reauth_successful": "Credentials updated.",
+      "wrong_printer": "The responding printer does not match the configured printer."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Prusa Extras options",
+        "description": "Choose settings, a read-only file browser, or the demo state."
+      },
+      "demo": {
+        "title": "Demo scenario",
+        "description": "Change the running demo without reloading. PRINTING advances timing; PAUSED freezes; FINISHED and STOPPED end the sample; IDLE clears job fields; ERROR reports a fault; OFFLINE simulates disconnection. Polling follows your selected settings.",
+        "data": {
+          "demo_state": "Simulated state"
+        }
+      },
+      "settings": {
+        "title": "Polling and currency settings",
+        "description": "Adaptive polling uses a faster interval for active jobs and a slower one for idle printers. Failed requests back off up to 300 seconds. Disable adaptive polling to use the fixed interval. Currency is only a label matching your slicer; no conversion is performed.",
+        "data": {
+          "scan_interval": "Fixed interval (10\u2013300 seconds; used when adaptive polling is off)",
+          "cost_currency": "Slicer currency code (optional, e.g. USD)",
+          "adaptive_polling": "Adaptive polling",
+          "active_interval": "Active job interval (5\u201360 seconds)",
+          "idle_interval": "Idle interval (15\u2013300 seconds)"
+        }
+      },
+      "files": {
+        "title": "Browse file metadata",
+        "description": "Location: {location}\n\n{count} items in this location. This browser reads metadata only. Selecting a file updates the separate File metadata sensor.",
+        "data": {
+          "selection": "Storage, folder or file"
+        }
+      },
+      "file_details": {
+        "title": "File metadata",
+        "description": "{details}",
+        "data": {
+          "selection": "Next action"
+        }
+      }
+    },
+    "error": {
+      "invalid_interval": "Use an interval from 10 to 300 seconds.",
+      "invalid_currency": "Enter a three-letter currency code, or leave blank.",
+      "invalid_active": "Use 5 to 60 seconds.",
+      "invalid_idle": "Use 15 to 300 seconds, at least as long as the active interval.",
+      "cannot_browse": "Unable to read this location. Check the printer connection, storage availability and API support, then refresh or choose another location."
+    },
+    "abort": {
+      "browser_closed": "File browser closed. Polling and demo settings were not changed.",
+      "printer_unavailable": "The integration is not loaded. Enable or reload it, then try again."
+    }
+  }
+}

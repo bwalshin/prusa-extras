@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a Prusa Extras problem.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Prusa Extras version
+    validations:
+      required: true
+  - type: input
+    id: homeassistant
+    attributes:
+      label: Home Assistant Core version
+    validations:
+      required: true
+  - type: input
+    id: printer
+    attributes:
+      label: Printer model and PrusaLink version
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Which device?
+      options:
+        - Physical printer
+        - Demo
+        - Both
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove passwords, tokens, addresses and personal file details before posting.
+      render: text
+

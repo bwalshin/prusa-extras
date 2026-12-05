@@ -1,0 +1,45 @@
+blueprint:
+  name: Prusa Extras — Print lifecycle action
+  description: >-
+    Run actions when Prusa Extras observes a print starting, pausing, resuming,
+    finishing, stopping, or entering an error state. Select a live printer or
+    the Demo device. Startup/reconnect observations do not replay events.
+  domain: automation
+  input:
+    printer:
+      name: Prusa Extras device
+      selector:
+        device:
+          filter:
+            - integration: prusa_extras
+    print_event:
+      name: Print event
+      default: finished
+      selector:
+        select:
+          options:
+            - label: Print started
+              value: started
+            - label: Print paused
+              value: paused
+            - label: Print resumed
+              value: resumed
+            - label: Print finished
+              value: finished
+            - label: Print stopped
+              value: stopped
+            - label: Print error
+              value: error
+    actions:
+      name: Actions to run
+      selector:
+        action: {}
+triggers:
+  - trigger: event
+    event_type: prusa_extras_print_event
+    event_data:
+      device_id: !input printer
+      event_type: !input print_event
+actions: !input actions
+mode: queued
+max: 10

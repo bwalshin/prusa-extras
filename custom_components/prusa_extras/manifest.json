@@ -1,0 +1,16 @@
+{
+  "domain": "prusa_extras",
+  "name": "Prusa Extras",
+  "codeowners": [
+    "@bwalshin"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/bwalshin/prusa-extras",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/bwalshin/prusa-extras/issues",
+  "requirements": [
+    "pyprusalink==3.0.0"
+  ],
+  "version": "0.4.1"
+}
