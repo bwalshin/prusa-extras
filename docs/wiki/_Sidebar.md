@@ -1,0 +1,11 @@
+[Prusa Extras wiki](https://github.com/bwalshin/prusa-extras/wiki)
+
+- [Installation](https://github.com/bwalshin/prusa-extras/wiki/Installation)
+- [Updates and migration](https://github.com/bwalshin/prusa-extras/wiki/Updates)
+- [Demo printer](https://github.com/bwalshin/prusa-extras/wiki/Demo)
+- [Sensors and data](https://github.com/bwalshin/prusa-extras/wiki/Sensors-and-data)
+- [File metadata browser](https://github.com/bwalshin/prusa-extras/wiki/File-metadata-browser)
+- [Polling and currency](https://github.com/bwalshin/prusa-extras/wiki/Polling-and-currency)
+- [Print history and automations](https://github.com/bwalshin/prusa-extras/wiki/Print-history-and-automations)
+- [Troubleshooting](https://github.com/bwalshin/prusa-extras/wiki/Troubleshooting)
+- [Development and releases](https://github.com/bwalshin/prusa-extras/wiki/Development)
