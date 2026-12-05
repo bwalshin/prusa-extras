@@ -84,8 +84,8 @@ inheriting aiohttp's web.Application. No test failed.
 The user confirmed that 0.2.2 appeared to work. Earlier screenshots confirmed a
 live PrusaLink 0.8.1 connection, idle printer diagnostics and storage values.
 
-Version 0.4.0 still needs installation on the user's physical HA instance and a
-real print-cycle test. Automated checks use actual HA classes/platforms with
+Version 0.4.0 was installed and the file browser was confirmed on the user's
+physical HA instance. A real print-cycle test remains pending. Automated checks use actual HA classes/platforms with
 mocked printer transport and offline demo data. HA reload and disk restoration
 are tested; a complete operating-system reboot has not been exercised here.
 
@@ -101,7 +101,7 @@ The user confirmed that the file browser works against the physical printer stor
 and response shape were checked against the Prusa specification and RPi server
 source; the automated transport uses mocked responses. Browser UI validation
 covers HA options flows and frontend schema serialization, rather than a full
-rendered browser screenshot. GitHub publication is pending creation of the public repository.
+rendered browser screenshot. GitHub publication completed at https://github.com/bwalshin/prusa-extras.
 
 ## HACS packaging status
 
@@ -113,7 +113,8 @@ rendered browser screenshot. GitHub publication is pending creation of the publi
 - GitHub Actions workflow YAML parses and declares limited default permissions;
   the release job alone has permission to create a GitHub release.
 - No runtime code or existing entity IDs changed from the user-tested 0.4.0.
-- HACS and hassfest checks are configured but have NOT run on GitHub. They need
-  an actual public repository and its metadata/release. Local checks do not
-  substitute for those remote validations.
-- The first publication and live physical print-cycle check remain pending.
+- GitHub-hosted tests (101), Ruff and hassfest passed for the release commit.
+- Version v0.4.1 is published with the 441,683-byte prusa_extras.zip asset.
+- The first HACS validation found missing repository description/topics. The
+  description is now set; topics and a successful rerun still need confirmation.
+- The live physical print-cycle check remains pending.

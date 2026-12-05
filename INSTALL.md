@@ -1,8 +1,8 @@
 # HACS installation and migration — 0.4.1
 
 This source is prepared for **https://github.com/bwalshin/prusa-extras**.
-The repository and first GitHub release must be published before the URL works
-in HACS. See RELEASING.md for that first publication step.
+Version 0.4.1 is published with the HACS release asset. Follow the custom
+repository installation steps below.
 
 Once published:
 
